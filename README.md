@@ -16,7 +16,6 @@ This repository hosts a GitHub Pages site serving as my professional portfolio a
 - **Enterprise GIS Development**: Production-ready ArcPy scripting and ArcGIS Pro SDK development
 - **Spatial Automation**: Modernizing legacy workflows and building scalable geodatabase solutions
 - **GeoAI Exploration**: Practical integration of AI tools in GIS workflows (not hype-driven)
-- **Technical Communication**: Publisher of "Null Island Dispatch" newsletter
 
 ## Site Structure
 
@@ -26,7 +25,6 @@ The portfolio is built as a single-page resume site with the following sections:
 2. **Professional Experience**: Detailed work history with Kentucky Energy & Environment Cabinet
 3. **Technical Skills**: Comprehensive listing of platforms, languages, databases, and specializations
 4. **Featured Projects**: Highlighted work including:
-   - Null Island Dispatch newsletter
    - Automated geospatial workflows
    - Meridian news synthesis platform
    - Lost Signal web based FPS
@@ -91,9 +89,6 @@ This portfolio prioritizes:
 - **Location**: Waddy, Kentucky
 
 ## Featured Work
-
-### Null Island Dispatch
-Weekly newsletter exploring GeoAI and LLM applications in geospatial workflows. Focuses on cutting through hype to identify genuinely useful AI tools for GIS professionals.
 
 ### Enterprise GIS Automation
 Production-ready suite of ArcPy scripts for spatial data processing, geodatabase management, and FGDC-compliant metadata generation used in Kentucky's environmental regulatory workflows.
